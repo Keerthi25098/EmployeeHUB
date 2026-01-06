@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Update / Delete Employee</title>
+    <link rel="stylesheet" href="update.css">
+</head>
+<body>
+
+<header class="header-container">
+    <h1>Update / Delete Employee</h1>
+</header>
+
+<div class="update-container">
+    <input type="text" id="searchId" placeholder="Enter Employee ID">
+    <button id="searchBtn">Search</button>
+
+    <form id="updateForm">
+        <input type="text" id="empName" placeholder="Name">
+        <input type="email" id="empEmail" placeholder="Email">
+        <input type="text" id="empRole" placeholder="Role">
+        <input type="number" id="empSalary" placeholder="Salary">
+        <button type="submit" class="update-btn">Update</button>
+        <button type="button" class="delete-btn">Delete</button>
+    </form>
+    <p id="msg"></p> 
+</div>
+<footer>
+    <p>© 2026 Employee Management System</p>
+</footer>
+<script src="update.js"></script>
+</body>
+</html>

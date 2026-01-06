@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EmployeeHub</title>
+    <link rel="stylesheet" href="styles1.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>EmployeeHub</h1>
+    <nav>
+        <button onclick="showSection('add')">Add</button>
+        <button onclick="showSection('view')">View</button>
+        <button onclick="showSection('search')">Search</button>
+        <button onclick="showSection('update')">Update / Delete</button>
+    </nav>
+</header>
+
+<!-- ADD -->
+<section id="add" class="section">
+    <h2>Add Employee</h2>
+    <form id="employeeForm">
+        <input type="text" id="empId" placeholder="Employee ID" required>
+        <input type="text" id="empName" placeholder="Name" required>
+        <input type="email" id="empEmail" placeholder="Email" required>
+        <input type="text" id="empRole" placeholder="Role" required>
+        <input type="number" id="empSalary" placeholder="Salary" required>
+        <button type="submit">Add Employee</button>
+    </form>
+    <p id="addMsg"></p>
+</section>
+
+<!-- VIEW -->
+<section id="view" class="section hidden">
+    <h2>View Employees</h2>
+    <div class="container" id="employeeList"></div>
+    <div class="result" id="viewResult">Click an employee</div>
+</section>
+
+<!-- SEARCH -->
+<section id="search" class="section hidden">
+    <h2>Search Employee</h2>
+    <input type="text" id="searchId" placeholder="Employee ID">
+    <button onclick="searchEmployee()">Search</button>
+    <div class="result" id="searchResult"></div>
+</section>
+
+<!-- UPDATE / DELETE -->
+<section id="update" class="section hidden">
+    <h2>Update / Delete</h2>
+    <input type="text" id="updateId" placeholder="Employee ID">
+    <button onclick="loadEmployee()">Load</button>
+
+    <form id="updateForm">
+        <input type="text" id="uName" placeholder="Name">
+        <input type="email" id="uEmail" placeholder="Email">
+        <input type="text" id="uRole" placeholder="Role">
+        <input type="number" id="uSalary" placeholder="Salary">
+
+        <button type="submit" class="update-btn">Update</button>
+        <button type="button" class="delete-btn" onclick="deleteEmployee()">Delete</button>
+    </form>
+    <p id="updateMsg"></p>
+</section>
+
+<script src="script1.js"></script>
+</body>
+</html>
